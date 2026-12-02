@@ -20,6 +20,7 @@ Develop a modern data warehouse using snowflake and dbt  to consolidate sales da
 - **Documentation**: Provide clear documentation of the data model to support both business stakeholders and analytics teams.
 
 ---
+<img width="1302" height="1160" alt="data arhitecture" src="https://github.com/user-attachments/assets/aa9e680c-b36c-42c1-a897-4e80d905207f" />
 
 ### BI: Analytics & Reporting (Data Analytics)
 
